@@ -8,10 +8,10 @@ from pydantic import BaseModel, Field
 app = FastAPI(title="PayNova Payment Service")
 
 WALLET_SERVICE_URL = os.getenv(
-    "WALLET_SERVICE_URL", "http://localhost:8003"
+    "WALLET_SERVICE_URL", "http://wallet-service:8003"
 )
 NOTIFICATION_SERVICE_URL = os.getenv(
-    "NOTIFICATION_SERVICE_URL", "http://localhost:8004"
+    "NOTIFICATION_SERVICE_URL", "http://notification-service:8004"
 )
 
 
