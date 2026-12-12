@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: notification-service
-          image: A525212/paynova-notification:latest
+          image: 525212/paynova-notification:latest
           ports:
             - containerPort: 8004
 ---
